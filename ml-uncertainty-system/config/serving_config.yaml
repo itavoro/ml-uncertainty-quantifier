@@ -1,0 +1,19 @@
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+  reload: false
+  
+ray:
+  num_replicas: 3
+  max_concurrent_queries: 100
+  batch_wait_timeout_s: 0.1
+  
+inference:
+  max_batch_size: 32
+  timeout: 10.0
+  return_uncertainty: true
+  
+cache:
+  ttl: 3600
+  max_size: 10000

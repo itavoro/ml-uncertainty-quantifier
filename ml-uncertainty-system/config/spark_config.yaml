@@ -1,0 +1,27 @@
+spark:
+  app_name: "ML Feature Engineering"
+  master: "local[*]"
+  executor_memory: "4g"
+  driver_memory: "2g"
+  
+feature_engineering:
+  batch_size: 10000
+  n_partitions: 8
+  cache_intermediate: true
+  
+features:
+  numerical:
+    - mean
+    - std
+    - min
+    - max
+    - median
+    - q25
+    - q75
+  categorical:
+    - one_hot
+    - frequency
+  temporal:
+    - hour
+    - day_of_week
+    - month
